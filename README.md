@@ -19,6 +19,16 @@ This guide provides comprehensive recommendations for purchasing land, building 
 
 ---
 
+## 🗣️ Discussion Documents
+
+**For discussing with your friend:**
+- **[DISCUSSION-GUIDE.md](./DISCUSSION-GUIDE.md)** - Complete discussion guide with all key points
+- **[QUICK-COMPARISON.md](./QUICK-COMPARISON.md)** - One-page comparison table for quick reference
+
+**Start here for easy discussion!**
+
+---
+
 ## Document Structure
 
 This guide is organized into the following sections:
